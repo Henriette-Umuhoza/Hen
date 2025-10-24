@@ -1,0 +1,7 @@
+START
+DECLARE n
+FOR n<--1 to 10
+  Square<-- n*n
+  OUTPUT Square
+END FOR 
+END
